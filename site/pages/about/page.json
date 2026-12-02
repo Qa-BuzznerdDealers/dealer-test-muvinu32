@@ -1,0 +1,86 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "section",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 7
+      },
+      "children": [
+        {
+          "id": "row",
+          "type": "row",
+          "props": {
+            "gap": 6
+          },
+          "children": [
+            {
+              "id": "column",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "row-2",
+                  "type": "row",
+                  "props": {
+                    "gap": 6
+                  },
+                  "children": [
+                    {
+                      "id": "column-2",
+                      "type": "column",
+                      "props": {
+                        "span": 6
+                      },
+                      "children": [
+                        {
+                          "id": "image",
+                          "type": "image",
+                          "props": {
+                            "width": "full",
+                            "image": {
+                              "src": "https://vendure.aionerds.com/assets/source/f6/dms-82f12c76fbd3.jpg",
+                              "alt": "dms-82f12c76fbd3.jpg",
+                              "width": 800,
+                              "height": 331
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "column-3",
+                      "type": "column",
+                      "props": {
+                        "span": 6
+                      },
+                      "children": [
+                        {
+                          "id": "image-2",
+                          "type": "image",
+                          "props": {
+                            "width": "full",
+                            "image": {
+                              "src": "https://vendure.aionerds.com/assets/source/c9/dms-7af94384210f.jpg",
+                              "alt": "dms-7af94384210f.jpg",
+                              "width": 800,
+                              "height": 495
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -277,5 +277,23 @@
       "footer": null,
       "utilityNav": null
     }
+  },
+  {
+    "slug": "about",
+    "dir": "about",
+    "title": "About",
+    "description": "Know About Us",
+    "path": "/about",
+    "out": "about/index.html",
+    "status": "draft",
+    "seo": {
+      "ogImage": null,
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    }
   }
 ]
