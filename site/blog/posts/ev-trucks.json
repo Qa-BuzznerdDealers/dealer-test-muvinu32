@@ -1,0 +1,85 @@
+{
+  "slug": "ev-trucks",
+  "title": "Ev Trucks",
+  "description": "",
+  "status": "draft",
+  "date": "2026-12-02",
+  "coverImage": null,
+  "nodes": [
+    {
+      "id": "ev-section",
+      "type": "section",
+      "props": {
+        "background": "none",
+        "paddingY": 7
+      },
+      "children": [
+        {
+          "id": "ev-row",
+          "type": "row",
+          "props": {
+            "gap": 6,
+            "stackOn": "tablet"
+          },
+          "children": [
+            {
+              "id": "ev-description-col",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "ev-heading",
+                  "type": "heading",
+                  "props": {
+                    "text": "EV Trucks",
+                    "headingLevel": 1
+                  }
+                },
+                {
+                  "id": "ev-text",
+                  "type": "text",
+                  "props": {
+                    "text": "Explore our selection of electric trucks built for efficiency and performance. Designed for both urban and rural settings, our EV trucks provide an eco-friendly solution without compromising on power.",
+                    "align": "left"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ev-cta-col",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "ev-image",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/media/ev-truck.jpg",
+                      "alt": "Electric Truck"
+                    }
+                  }
+                },
+                {
+                  "id": "ev-buttons",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "browse-inventory"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
