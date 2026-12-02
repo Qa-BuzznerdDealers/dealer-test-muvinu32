@@ -264,13 +264,14 @@
   {
     "slug": "carrer",
     "dir": "carrer",
-    "title": "Carrer",
+    "title": "CARRER",
     "path": "/carrer",
     "out": "carrer/index.html",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "keywords": []
     },
     "templates": {
       "header": null,
