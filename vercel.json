@@ -44,12 +44,5 @@
         }
       ]
     }
-  ],
-  "redirects": [
-    {
-      "source": "/blog/kenworth-ev-trucks{/}?",
-      "destination": "/blog/kenworth-ev-truck",
-      "statusCode": 301
-    }
   ]
 }
