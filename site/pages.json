@@ -260,5 +260,22 @@
       "utilityNav": null
     },
     "pageType": "Home"
+  },
+  {
+    "slug": "carrer",
+    "dir": "carrer",
+    "title": "Carrer",
+    "path": "/carrer",
+    "out": "carrer/index.html",
+    "status": "draft",
+    "seo": {
+      "ogImage": null,
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    }
   }
 ]

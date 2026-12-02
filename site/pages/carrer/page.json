@@ -1,0 +1,64 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "career-section",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "background": "none",
+        "paddingY": 7
+      },
+      "children": [
+        {
+          "id": "career-row",
+          "type": "row",
+          "props": {
+            "gap": 6,
+            "align": "center",
+            "stackOn": "mobile"
+          },
+          "children": [
+            {
+              "id": "career-column-main",
+              "type": "column",
+              "props": {
+                "span": 8,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "career-heading",
+                  "type": "heading",
+                  "props": {
+                    "text": "Join Our Team",
+                    "headingLevel": 1,
+                    "align": "center"
+                  }
+                },
+                {
+                  "id": "career-text",
+                  "type": "text",
+                  "props": {
+                    "text": "Explore exciting career opportunities at BuzzNerd Dealer. We are looking for passionate and dedicated individuals to join our growing team.",
+                    "align": "center",
+                    "width": "prose"
+                  }
+                },
+                {
+                  "id": "career-form",
+                  "type": "form",
+                  "props": {
+                    "formId": "check-availability",
+                    "heading": "Apply Now",
+                    "headingLevel": 2
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
