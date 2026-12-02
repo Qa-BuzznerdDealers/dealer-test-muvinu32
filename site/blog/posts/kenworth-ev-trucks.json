@@ -36,7 +36,7 @@
                   "id": "ev-trucks-heading",
                   "type": "heading",
                   "props": {
-                    "text": "Kenworth EV Trucks",
+                    "text": "Kenworth EV Truck",
                     "headingLevel": 1,
                     "align": "left"
                   }
