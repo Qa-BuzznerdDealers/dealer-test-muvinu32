@@ -1,0 +1,88 @@
+{
+  "slug": "kenworth-ev-trucks",
+  "title": "Kenworth EV Trucks",
+  "description": "",
+  "status": "draft",
+  "date": "2026-12-02",
+  "coverImage": null,
+  "nodes": [
+    {
+      "id": "ev-trucks-section",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "background": "paper"
+      },
+      "children": [
+        {
+          "id": "ev-trucks-row",
+          "type": "row",
+          "props": {
+            "gap": 6,
+            "stackOn": "tablet"
+          },
+          "children": [
+            {
+              "id": "ev-trucks-copy",
+              "type": "column",
+              "props": {
+                "span": 7
+              },
+              "children": [
+                {
+                  "id": "ev-trucks-heading",
+                  "type": "heading",
+                  "props": {
+                    "text": "Kenworth EV Trucks",
+                    "headingLevel": 1,
+                    "align": "left"
+                  }
+                },
+                {
+                  "id": "ev-trucks-text",
+                  "type": "text",
+                  "props": {
+                    "text": "Kenworth's electric vehicles are leading the way in sustainability and efficiency. Discover the power and innovation behind these revolutionary trucks, designed to reduce emissions without compromising on performance.",
+                    "align": "left"
+                  }
+                },
+                {
+                  "id": "ev-trucks-buttons",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "browse-inventory"
+                      }
+                    ],
+                    "align": "left"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ev-trucks-image",
+              "type": "column",
+              "props": {
+                "span": 5
+              },
+              "children": [
+                {
+                  "id": "ev-trucks-image-widget",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/media/kenworth-ev-truck.jpg",
+                      "alt": "Kenworth EV Truck"
+                    },
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
