@@ -72,8 +72,10 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "/media/kenworth-ev-truck.jpg",
-                      "alt": "Kenworth EV Truck"
+                      "src": "https://vendure.aionerds.com/assets/source/fb/dms-a83d1bcf62f2.jpg",
+                      "alt": "Kenworth EV Truck",
+                      "width": 800,
+                      "height": 495
                     },
                     "width": "full"
                   }
