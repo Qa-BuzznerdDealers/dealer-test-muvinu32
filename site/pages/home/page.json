@@ -48,6 +48,9 @@
                   {
                     "label": "About",
                     "url": "https://dealer-test-muvinu32.vercel.app/about"
+                  },
+                  {
+                    "ctaId": "see-all-locations"
                   }
                 ]
               }
