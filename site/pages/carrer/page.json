@@ -31,7 +31,7 @@
                   "id": "career-heading",
                   "type": "heading",
                   "props": {
-                    "text": "Join Our Team",
+                    "text": "\"Join Our Team\"",
                     "headingLevel": 1,
                     "align": "center"
                   }
