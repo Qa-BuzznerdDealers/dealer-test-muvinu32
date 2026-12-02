@@ -6,19 +6,19 @@
   "rewrites": [
     {
       "source": "/store",
-      "destination": "https://test.aionerds.com/store"
+      "destination": "https://buzznerd-test.aionerds.com/store"
     },
     {
       "source": "/store/",
-      "destination": "https://test.aionerds.com/store/"
+      "destination": "https://buzznerd-test.aionerds.com/store/"
     },
     {
       "source": "/store/:path*/",
-      "destination": "https://test.aionerds.com/store/:path*/"
+      "destination": "https://buzznerd-test.aionerds.com/store/:path*/"
     },
     {
       "source": "/store/:path*",
-      "destination": "https://test.aionerds.com/store/:path*"
+      "destination": "https://buzznerd-test.aionerds.com/store/:path*"
     }
   ],
   "headers": [
