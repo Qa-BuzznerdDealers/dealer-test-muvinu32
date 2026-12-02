@@ -59,8 +59,10 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "/media/ev-truck.jpg",
-                      "alt": "Electric Truck"
+                      "src": "https://vendure.aionerds.com/assets/source/fb/dms-a83d1bcf62f2.jpg",
+                      "alt": "Electric Truck",
+                      "width": 800,
+                      "height": 495
                     }
                   }
                 },
