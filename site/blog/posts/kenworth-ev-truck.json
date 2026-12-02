@@ -4,7 +4,6 @@
   "description": "",
   "status": "published",
   "date": "2026-12-02",
-  "coverImage": null,
   "nodes": [
     {
       "id": "ev-trucks-section",
@@ -92,5 +91,6 @@
   ],
   "seo": {
     "title": "Kenworth EV Truck"
-  }
+  },
+  "coverImage": "https://vendure.aionerds.com/assets/source/2f/873082kwt7001jp_00000042354.webp"
 }
