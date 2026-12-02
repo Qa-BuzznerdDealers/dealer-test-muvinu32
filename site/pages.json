@@ -285,7 +285,7 @@
     "description": "Know About Us",
     "path": "/about",
     "out": "about/index.html",
-    "status": "draft",
+    "status": "published",
     "seo": {
       "ogImage": null,
       "noindex": false
