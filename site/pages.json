@@ -267,7 +267,7 @@
     "title": "CARRER",
     "path": "/carrer",
     "out": "carrer/index.html",
-    "status": "archived",
+    "status": "draft",
     "seo": {
       "ogImage": null,
       "noindex": false,
