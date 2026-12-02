@@ -11,7 +11,10 @@
       "type": "section",
       "props": {
         "background": "none",
-        "paddingY": 7
+        "paddingY": 7,
+        "backgroundVideo": {
+          "poster": "https://vendure.aionerds.com/assets/source/d5/dms-24ab5123f30d.jpg"
+        }
       },
       "children": [
         {
