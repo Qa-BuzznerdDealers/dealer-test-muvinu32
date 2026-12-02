@@ -22,6 +22,41 @@
       }
     },
     {
+      "id": "row",
+      "type": "row",
+      "props": {
+        "gap": 6
+      },
+      "children": [
+        {
+          "id": "column",
+          "type": "column",
+          "props": {
+            "span": 6
+          },
+          "children": [
+            {
+              "id": "buttons",
+              "type": "buttons",
+              "props": {
+                "align": "center",
+                "items": [
+                  {
+                    "label": "Carrer",
+                    "url": "https://dealer-test-muvinu32.vercel.app/carrer"
+                  },
+                  {
+                    "label": "About",
+                    "url": "https://dealer-test-muvinu32.vercel.app/about"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "quick",
       "type": "iconGrid",
       "props": {
