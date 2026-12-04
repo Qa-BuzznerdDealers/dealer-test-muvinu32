@@ -2,12 +2,5 @@
   "version": 1,
   "managedBy": "admin",
   "useWildcards": false,
-  "redirects": [
-    {
-      "from": "/blog/kenworth-ev-trucks",
-      "to": "/blog/kenworth-ev-truck",
-      "statusCode": 301,
-      "note": "Page moved to /blog/kenworth-ev-truck"
-    }
-  ]
+  "redirects": []
 }
