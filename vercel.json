@@ -6,19 +6,47 @@
   "rewrites": [
     {
       "source": "/store",
-      "destination": "https://buzznerd-test.aionerds.com/store"
+      "destination": "https://test.aionerds.com/store"
     },
     {
       "source": "/store/",
-      "destination": "https://buzznerd-test.aionerds.com/store/"
+      "destination": "https://test.aionerds.com/store/"
     },
     {
       "source": "/store/:path*/",
-      "destination": "https://buzznerd-test.aionerds.com/store/:path*/"
+      "destination": "https://test.aionerds.com/store/:path*/"
     },
     {
       "source": "/store/:path*",
-      "destination": "https://buzznerd-test.aionerds.com/store/:path*"
+      "destination": "https://test.aionerds.com/store/:path*"
+    },
+    {
+      "source": "/:lang(en|es|fr|pt|de|zh|vi|ko|tl|ar|ru|hi)/store",
+      "destination": "https://test.aionerds.com/:lang/store"
+    },
+    {
+      "source": "/:lang(en|es|fr|pt|de|zh|vi|ko|tl|ar|ru|hi)/store/",
+      "destination": "https://test.aionerds.com/:lang/store/"
+    },
+    {
+      "source": "/:lang(en|es|fr|pt|de|zh|vi|ko|tl|ar|ru|hi)/store/:path*",
+      "destination": "https://test.aionerds.com/:lang/store/:path*"
+    },
+    {
+      "source": "/:lang(en|es|fr|pt|de|zh|vi|ko|tl|ar|ru|hi)/:section(account|api|checkout|collections|complete-profile|embed|forms|inventory|locales|parts|phone-auth|products|rentals|request-more-info|s|search|showrooms|sign-in|sign-up|sitemap|verify|verify-email-address-change|widgets)",
+      "destination": "https://test.aionerds.com/:lang/:section"
+    },
+    {
+      "source": "/:lang(en|es|fr|pt|de|zh|vi|ko|tl|ar|ru|hi)/:section(account|api|checkout|collections|complete-profile|embed|forms|inventory|locales|parts|phone-auth|products|rentals|request-more-info|s|search|showrooms|sign-in|sign-up|sitemap|verify|verify-email-address-change|widgets)/",
+      "destination": "https://test.aionerds.com/:lang/:section/"
+    },
+    {
+      "source": "/:lang(en|es|fr|pt|de|zh|vi|ko|tl|ar|ru|hi)/:section(account|api|checkout|collections|complete-profile|embed|forms|inventory|locales|parts|phone-auth|products|rentals|request-more-info|s|search|showrooms|sign-in|sign-up|sitemap|verify|verify-email-address-change|widgets)/:path*/",
+      "destination": "https://test.aionerds.com/:lang/:section/:path*/"
+    },
+    {
+      "source": "/:lang(en|es|fr|pt|de|zh|vi|ko|tl|ar|ru|hi)/:section(account|api|checkout|collections|complete-profile|embed|forms|inventory|locales|parts|phone-auth|products|rentals|request-more-info|s|search|showrooms|sign-in|sign-up|sitemap|verify|verify-email-address-change|widgets)/:path*",
+      "destination": "https://test.aionerds.com/:lang/:section/:path*"
     }
   ],
   "headers": [

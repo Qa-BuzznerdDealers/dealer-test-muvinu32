@@ -168,7 +168,12 @@
 // library the site loads, or onto an image, and the build publishes it in
 // `/partials/manifest.json` as `icons`. Unmapped slots keep the storefront's own
 // characters; a site with no file publishes no `icons` and nothing changes.
-export const RENDERER_VERSION = '4.25.0';
+// 4.25.1 — cookie consent holds back third-party embeds the register never named.
+// YouTube and Vimeo iframes (the `video` block's output included) wait for `marketing`
+// under opt-in, and the gate now also catches an iframe whose `src` is set from script or
+// `innerHTML`. A dealer's own register rule for the same host still wins. Sites without
+// consent are unchanged.
+export const RENDERER_VERSION = '4.25.1';
 
 export {
   LOCATION_SOURCE,

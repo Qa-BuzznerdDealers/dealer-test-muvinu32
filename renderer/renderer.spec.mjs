@@ -3515,11 +3515,14 @@ test('consent appearance settings are kept only when safe to write into a style 
   assert.equal(bad.fontSize, 14);
 });
 
+/** The built-in embed rules, which sit after whatever the register names. */
+const EMBED_NEEDLES = ['youtube.com', 'player.vimeo.com'];
+
 test('the default cookie register declares the consent cookie and blocks the common trackers', () => {
   const c = consentConfig(withConsent({ mode: 'opt-in' }, []));
   assert.equal(c.cookies.length, DEFAULT_COOKIES.length);
   assert.equal(c.cookies.find((k) => k.name === 'bz_consent').category, 'essential');
-  assert.deepEqual(c.providers.map((p) => p.category), ['analytics', 'analytics', 'marketing', 'marketing']);
+  assert.deepEqual(c.providers.map((p) => p.category), ['analytics', 'analytics', 'marketing', 'marketing', 'marketing', 'marketing'], 'four register rules, then the built-in YouTube and Vimeo embed rules');
   assert.ok(c.providers.some((p) => p.needles.includes('connect.facebook.net')));
   assert.equal(c.clearMap.some((m) => m.name === 'bz_consent'), false, 'essential is never cleared');
   assert.equal(c.clearMap.some((m) => m.name === 'bz_vid'), false, 'HttpOnly is never cleared');
@@ -3542,9 +3545,9 @@ test("a dealer's register replaces the default, normalises patterns, and offers 
   assert.equal(c.cookies[0].pattern, 'widget.example.com|cdn.chat.example');
   assert.deepEqual(c.categories, ['analytics', 'functional', 'marketing']);
   assert.deepEqual(c.defaultOn, ['functional']);
-  assert.deepEqual(c.providers, [{ needles: ['widget.example.com', 'cdn.chat.example'], category: 'functional' }], 'a disabled cookie blocks nothing');
+  assert.deepEqual(c.providers.filter((p) => !EMBED_NEEDLES.some((n) => p.needles.includes(n))), [{ needles: ['widget.example.com', 'cdn.chat.example'], category: 'functional' }], 'a disabled cookie blocks nothing');
   assert.deepEqual(c.clearMap, [{ name: 'chat_id', domain: '', category: 'functional' }]);
-  assert.deepEqual(consentConfig(withConsent({ mode: 'opt-in', cookies: [] }, [])).providers, [], 'an empty register is allowed');
+  assert.deepEqual(consentConfig(withConsent({ mode: 'opt-in', cookies: [] }, [])).providers.filter((p) => !EMBED_NEEDLES.some((n) => p.needles.includes(n))), [], 'an empty register is allowed');
 });
 
 test('gateMarkup holds back matching scripts and iframes in dealer markup, and nothing else', () => {
@@ -3704,7 +3707,7 @@ test('a category the dealer marked necessary is always on, never blocked and nev
   }, []));
   assert.deepEqual(c.necessaryCategories, ['functional']);
   assert.deepEqual(c.defaultOn, ['analytics'], 'necessary is on anyway');
-  assert.deepEqual(c.providers.map((p) => p.category), ['analytics']);
+  assert.deepEqual(c.providers.filter((p) => !EMBED_NEEDLES.some((n) => p.needles.includes(n))).map((p) => p.category), ['analytics']);
   assert.deepEqual(c.clearMap.map((m) => m.name), ['_ga']);
   const { api, jar } = runGate({ mode: 'opt-in', categories: ['functional', 'analytics'], necessaryCategories: ['functional'] }, { providers: [] });
   assert.equal(api.allowed('functional'), true);
@@ -3756,4 +3759,30 @@ test('the banner runtime keeps the plugin hooks, API names and paragraphs', () =
     'window.bznrdConsent', 'openPreferences', "a.target = '_blank'", "a.rel = 'noopener'", 'function paragraphs', 'api.necessary(name)']) {
     assert.ok(src.includes(hook), hook);
   }
+});
+
+/* ------------------------------------ cookie consent: built-in embed rules */
+
+test('consent: YouTube and Vimeo embeds are held back under opt-in even with the default register', () => {
+  const cfg = { platformConsent: { mode: 'opt-in' } };
+  const yt = gateMarkup('<iframe src="https://www.youtube-nocookie.com/embed/abc123def45?rel=0" title="x"></iframe>', cfg);
+  assert.match(yt, /src="about:blank"/);
+  assert.match(yt, /data-bz-consent="marketing"/);
+  assert.match(yt, /data-bz-src="https:\/\/www\.youtube-nocookie\.com\/embed\/abc123def45\?rel=0"/);
+  assert.match(gateMarkup('<iframe src="https://player.vimeo.com/video/123456?dnt=1"></iframe>', cfg), /data-bz-consent="marketing"/);
+  assert.equal(consentConfig(cfg).providers.some((p) => p.needles.includes('youtube.com')), true);
+});
+
+test('consent: a register rule or a necessary category overrides the built-in embed rule; off changes nothing', () => {
+  const own = { platformConsent: { mode: 'opt-in', cookies: [{ name: 'YSC', category: 'analytics', pattern: 'youtube.com' }] } };
+  assert.match(gateMarkup('<iframe src="https://www.youtube.com/embed/abc123def45"></iframe>', own), /data-bz-consent="analytics"/);
+  const kept = { platformConsent: { mode: 'opt-in', cookies: [{ name: 'YSC', category: 'essential', pattern: 'youtube.com' }] } };
+  assert.doesNotMatch(gateMarkup('<iframe src="https://www.youtube.com/embed/abc123def45"></iframe>', kept), /data-bz-consent/);
+  const html = '<iframe src="https://www.youtube.com/embed/abc123def45"></iframe>';
+  assert.equal(gateMarkup(html, { platformConsent: { mode: 'off' } }), html);
+});
+
+test('consent: the gate source guards iframe src assignment at runtime', () => {
+  const gate = consentGateScript({ platformConsent: { mode: 'opt-in' } });
+  assert.match(gate, /HTMLIFrameElement\.prototype/);
 });

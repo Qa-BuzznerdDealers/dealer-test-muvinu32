@@ -197,6 +197,21 @@ export const DEFAULT_COOKIES = [
   },
 ];
 
+/**
+ * Third-party embeds the platform itself renders (the `video` block) or that a
+ * dealer pastes everywhere, held back under consent whether or not the dealer's
+ * cookie register names them. A video player's cookies are set by the
+ * provider's own domain, inside the iframe, so no script on this page can clear
+ * them — the only way to keep them out is not to load the frame at all.
+ *
+ * Register rules win: a dealer who lists one of these needles under another
+ * category (or as necessary) keeps that decision.
+ */
+const BUILTIN_EMBEDS = [
+  { needles: ['youtube.com', 'youtube-nocookie.com', 'youtu.be'], category: 'marketing' },
+  { needles: ['player.vimeo.com'], category: 'marketing' },
+];
+
 const str = (value, fallback) => (typeof value === 'string' && value.trim() ? value : fallback);
 const bool = (value, fallback) => (typeof value === 'boolean' ? value : fallback);
 const oneOf = (value, options, fallback) => (options.includes(value) ? value : fallback);
@@ -264,6 +279,17 @@ function providersOf(cookies, necessary) {
     seen.add(key);
     out.push({ needles, category: cookie.category });
   }
+  // Built-in embed rules go last so a register rule matches first. A needle the
+  // dealer declared under a necessary category is theirs to keep unblocked.
+  const exempt = new Set();
+  for (const cookie of cookies) {
+    if (cookie.enabled && necessary.has(cookie.category)) for (const n of needlesOf(cookie.pattern)) exempt.add(n);
+  }
+  for (const embed of BUILTIN_EMBEDS) {
+    if (necessary.has(embed.category)) continue;
+    const needles = embed.needles.filter((n) => !exempt.has(n));
+    if (needles.length) out.push({ needles, category: embed.category });
+  }
   return out;
 }
 
@@ -316,6 +342,11 @@ export function consentConfig(config) {
   // so that category is offered too — the same rule as for providers.
   for (const cookie of cookies) {
     if (cookie.category !== 'essential' && !categories.includes(cookie.category)) categories.push(cookie.category);
+  }
+
+  // The built-in embed rules gate under a category too, so it must be offered.
+  for (const embed of BUILTIN_EMBEDS) {
+    if (!categories.includes(embed.category)) categories.push(embed.category);
   }
 
   const text = {};
@@ -434,6 +465,10 @@ if(P.length){var nativeCreate=document.createElement;
 document.createElement=function(tag){var el=nativeCreate.apply(document,arguments);if((''+tag).toLowerCase()!=='script')return el;var nativeSet=el.setAttribute;var proto=window.HTMLScriptElement&&HTMLScriptElement.prototype;var desc=proto?Object.getOwnPropertyDescriptor(proto,'src'):null;
 try{Object.defineProperty(el,'src',{configurable:true,enumerable:true,get:function(){return desc&&desc.get?desc.get.call(el):el.getAttribute('src');},set:function(v){var c='';try{c=blocking(v);}catch(e){}if(c){el.type='text/plain';hold(el,c,String(v));return;}if(desc&&desc.set)desc.set.call(el,v);else nativeSet.call(el,'src',v);}});}catch(e){}
 el.setAttribute=function(n,v){if((''+n).toLowerCase()==='src'){var c='';try{c=blocking(v);}catch(e){}if(c){nativeSet.call(el,'type','text/plain');nativeSet.call(el,'data-bz-consent',c);nativeSet.call(el,'data-bz-src',String(v));return;}}return nativeSet.call(el,n,v);};return el;};
+try{var ip=window.HTMLIFrameElement&&HTMLIFrameElement.prototype;var isrc=ip?Object.getOwnPropertyDescriptor(ip,'src'):null;if(isrc&&isrc.set){Object.defineProperty(ip,'src',{configurable:true,enumerable:isrc.enumerable,get:isrc.get,set:function(v){var c='';try{c=blocking(v);}catch(e){}if(c){hold(this,c,String(v));isrc.set.call(this,'about:blank');return;}isrc.set.call(this,v);}});}var nativeAttr=Element.prototype.setAttribute;Element.prototype.setAttribute=function(n,v){if(this.tagName==='IFRAME'&&(''+n).toLowerCase()==='src'){var c='';try{c=blocking(v);}catch(e){}if(c){hold(this,c,String(v));return nativeAttr.call(this,'src','about:blank');}}return nativeAttr.apply(this,arguments);};}catch(e){}
+try{function sanitize(h,el){if(typeof h!=='string'||!/<iframe/i.test(h))return h;var t=el&&el.localName;if(t==='script'||t==='style'||t==='textarea'||t==='title'||t==='noscript')return h;try{var dd=document.implementation.createHTMLDocument('');var host=dd.createElement(t&&/^[a-z][a-z0-9-]*$/.test(t)?t:'div');ih.set.call(host,h);var fs=host.querySelectorAll('iframe[src]');var ch=false;for(var i=0;i<fs.length;i++){var u=fs[i].getAttribute('src')||'';var c=u.indexOf('about:blank')===0?'':blocking(u);if(c){hold(fs[i],c,u);fs[i].setAttribute('src','about:blank');ch=true;}}return ch?host.innerHTML:h;}catch(e){return h;}}
+var ih=Object.getOwnPropertyDescriptor(Element.prototype,'innerHTML');if(ih&&ih.set)Object.defineProperty(Element.prototype,'innerHTML',{configurable:true,enumerable:ih.enumerable,get:ih.get,set:function(v){ih.set.call(this,sanitize(v,this));}});
+var iah=Element.prototype.insertAdjacentHTML;Element.prototype.insertAdjacentHTML=function(p,h){var edge=(''+p).toLowerCase();return iah.call(this,p,sanitize(h,edge==='beforebegin'||edge==='afterend'?this.parentElement:this));};}catch(e){}
 try{new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var added=ms[i].addedNodes;for(var j=0;j<added.length;j++){var n=added[j];if(!n||n.nodeType!==1||n.hasAttribute('data-bz-consent')||n.hasAttribute('data-bznrd-category'))continue;var t=n.tagName.toLowerCase();var src=n.getAttribute('src')||'';if(t==='script'){if((n.getAttribute('type')||'').toLowerCase()==='text/plain')continue;var c=blocking(src);if(c&&n.parentNode){var r=nativeCreate.call(document,'script');r.type='text/plain';hold(r,c,src);n.parentNode.replaceChild(r,n);}}else if(t==='iframe'&&src.indexOf('about:blank')!==0){var ic=blocking(src);if(ic){hold(n,ic,src);n.setAttribute('src','about:blank');}}}}}).observe(document.documentElement,{childList:true,subtree:true});}catch(e){}
 }
 if(C.gcm&&C.gcm.enabled){if(C.gcm.urlPassthrough)gtag('set','url_passthrough',true);if(C.gcm.adsDataRedaction)gtag('set','ads_data_redaction',true);var d=gcmState();d.wait_for_update=500;gtag('consent','default',d);}
