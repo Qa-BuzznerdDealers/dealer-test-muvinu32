@@ -60,7 +60,107 @@
           "limit": 4
         },
         "snapshot": {
-          "listings": []
+          "listings": [
+            {
+              "slug": "4-2023-international-lt-2",
+              "href": "products/4-2023-international-lt-2",
+              "title": "2023 International LT",
+              "price": "$0",
+              "facts": [
+                {
+                  "label": "Make",
+                  "value": "International"
+                },
+                {
+                  "label": "Model",
+                  "value": "LT"
+                },
+                {
+                  "label": "VIN",
+                  "value": "1HSHXSJR9PH123456"
+                }
+              ],
+              "image": {
+                "src": "preview/a9/1.1__03__preview.jpg",
+                "alt": "2023 International LT",
+                "width": 600,
+                "height": 400
+              }
+            },
+            {
+              "slug": "4-test",
+              "href": "products/4-test",
+              "title": "test",
+              "price": "$0",
+              "facts": [
+                {
+                  "label": "Fuel Type",
+                  "value": "diesel"
+                },
+                {
+                  "label": "Condition",
+                  "value": "new"
+                },
+                {
+                  "label": "Make",
+                  "value": "rer"
+                }
+              ],
+              "image": null
+            },
+            {
+              "slug": "4-2024-international-emv",
+              "href": "products/4-2024-international-emv",
+              "title": "2024 INTERNATIONAL EMV",
+              "price": "$0",
+              "facts": [
+                {
+                  "label": "VIN",
+                  "value": "3HAFFE2L3RL485081"
+                },
+                {
+                  "label": "Condition",
+                  "value": "used"
+                },
+                {
+                  "label": "Year",
+                  "value": "2024"
+                }
+              ],
+              "image": {
+                "src": "preview/a5/dms-8043066049__03__preview.jpg",
+                "alt": "2024 INTERNATIONAL EMV",
+                "width": 600,
+                "height": 400
+              }
+            },
+            {
+              "slug": "4-2025-hyundai",
+              "href": "products/4-2025-hyundai",
+              "title": "2025 HYUNDAI",
+              "price": "$0",
+              "facts": [
+                {
+                  "label": "Year",
+                  "value": "2025"
+                },
+                {
+                  "label": "Condition",
+                  "value": "New"
+                },
+                {
+                  "label": "Manufacturer",
+                  "value": "HYUNDAI"
+                }
+              ],
+              "image": {
+                "src": "preview/96/dms-9070598747__03__preview.jpg",
+                "alt": "2025 HYUNDAI",
+                "width": 600,
+                "height": 400
+              }
+            }
+          ]
         }
       }
     },
@@ -107,22 +207,22 @@
         "snapshot": {
           "locations": [
             {
-              "id": "8",
-              "name": "Buzznerd test",
+              "id": "15",
+              "name": "Bismarck",
               "subtitle": "",
-              "slug": "sarasota",
+              "slug": "bismarck",
               "num": "01",
               "href": null,
               "streetAddress": "4111 NE",
-              "city": "seattle",
+              "city": "Bismarck",
               "region": "",
               "postalCode": "",
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "",
+              "phone": "11145",
               "phoneUrl": null,
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=4111%20NE%2C%20seattle",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=4111%20NE%2C%20Bismarck",
               "email": null,
               "brands": "",
               "services": "",
@@ -132,8 +232,8 @@
               "perk1": null,
               "perk2": null,
               "perk3": null,
-              "departments": "",
-              "hours": "",
+              "departments": "Sales · Used Sales",
+              "hours": "Sales: 07:00–18:00 Mon–Fri, 08:00–14:00 Sat\n\nUsed Sales: 09:00–17:00 Mon–Fri",
               "phone2": null,
               "phone2Url": null,
               "phone3": null,
@@ -151,24 +251,154 @@
               "brandRows": [],
               "serviceRows": [],
               "perkRows": [],
-              "departmentRows": [],
-              "hoursRows": []
+              "departmentRows": [
+                {
+                  "name": "Sales",
+                  "key": "sales",
+                  "phone": null,
+                  "phoneUrl": null,
+                  "email": null,
+                  "hours": "07:00–18:00 Mon–Fri, 08:00–14:00 Sat"
+                },
+                {
+                  "name": "Used Sales",
+                  "key": "used_sales",
+                  "phone": null,
+                  "phoneUrl": null,
+                  "email": null,
+                  "hours": "09:00–17:00 Mon–Fri"
+                }
+              ],
+              "hoursRows": [
+                {
+                  "department": "Sales",
+                  "key": "sales",
+                  "summary": "07:00–18:00 Mon–Fri, 08:00–14:00 Sat",
+                  "days": [
+                    {
+                      "day": "Sunday",
+                      "hours": "Closed",
+                      "opensAt": null,
+                      "closesAt": null,
+                      "closed": true
+                    },
+                    {
+                      "day": "Monday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Tuesday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Wednesday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Thursday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Friday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Saturday",
+                      "hours": "08:00–14:00",
+                      "opensAt": "08:00",
+                      "closesAt": "14:00",
+                      "closed": false
+                    }
+                  ]
+                },
+                {
+                  "department": "Used Sales",
+                  "key": "used_sales",
+                  "summary": "09:00–17:00 Mon–Fri",
+                  "days": [
+                    {
+                      "day": "Sunday",
+                      "hours": "Closed",
+                      "opensAt": null,
+                      "closesAt": null,
+                      "closed": true
+                    },
+                    {
+                      "day": "Monday",
+                      "hours": "09:00–17:00",
+                      "opensAt": "09:00",
+                      "closesAt": "17:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Tuesday",
+                      "hours": "09:00–17:00",
+                      "opensAt": "09:00",
+                      "closesAt": "17:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Wednesday",
+                      "hours": "09:00–17:00",
+                      "opensAt": "09:00",
+                      "closesAt": "17:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Thursday",
+                      "hours": "09:00–17:00",
+                      "opensAt": "09:00",
+                      "closesAt": "17:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Friday",
+                      "hours": "09:00–17:00",
+                      "opensAt": "09:00",
+                      "closesAt": "17:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Saturday",
+                      "hours": "Closed",
+                      "opensAt": null,
+                      "closesAt": null,
+                      "closed": true
+                    }
+                  ]
+                }
+              ]
             },
             {
-              "id": "22",
+              "id": "11",
               "name": "Davenport",
               "subtitle": "",
-              "slug": "devnport",
+              "slug": "davenport",
               "num": "02",
               "href": null,
               "streetAddress": null,
-              "city": "",
-              "region": "",
-              "postalCode": "",
+              "city": null,
+              "region": null,
+              "postalCode": null,
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "",
+              "phone": null,
               "phoneUrl": null,
               "mapUrl": null,
               "email": null,
@@ -203,9 +433,9 @@
               "hoursRows": []
             },
             {
-              "id": "21",
-              "name": "DC",
-              "subtitle": "",
+              "id": "7",
+              "name": "Dc",
+              "subtitle": "Time Square",
               "slug": "dc",
               "num": "03",
               "href": null,
@@ -251,10 +481,10 @@
               "hoursRows": []
             },
             {
-              "id": "26",
-              "name": "DC",
+              "id": "14",
+              "name": "Dickinson",
               "subtitle": "",
-              "slug": "dc-2",
+              "slug": "dickinson",
               "num": "04",
               "href": null,
               "streetAddress": null,
@@ -299,20 +529,20 @@
               "hoursRows": []
             },
             {
-              "id": "20",
-              "name": "sarasota",
+              "id": "10",
+              "name": "Fargo",
               "subtitle": "",
-              "slug": "sarasota-2",
+              "slug": "fargo",
               "num": "05",
               "href": null,
               "streetAddress": null,
-              "city": "",
-              "region": "",
-              "postalCode": "",
+              "city": null,
+              "region": null,
+              "postalCode": null,
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "",
+              "phone": null,
               "phoneUrl": null,
               "mapUrl": null,
               "email": null,
@@ -347,20 +577,20 @@
               "hoursRows": []
             },
             {
-              "id": "19",
-              "name": "tamap",
+              "id": "16",
+              "name": "Grand Forks",
               "subtitle": "",
-              "slug": "tamap",
+              "slug": "grand-forks",
               "num": "06",
               "href": null,
               "streetAddress": null,
-              "city": "",
-              "region": "",
-              "postalCode": "",
+              "city": null,
+              "region": null,
+              "postalCode": null,
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "",
+              "phone": null,
               "phoneUrl": null,
               "mapUrl": null,
               "email": null,
@@ -395,10 +625,10 @@
               "hoursRows": []
             },
             {
-              "id": "27",
-              "name": "Tampa",
+              "id": "18",
+              "name": "Lexington",
               "subtitle": "",
-              "slug": "tampa",
+              "slug": "lexington",
               "num": "07",
               "href": null,
               "streetAddress": null,
@@ -443,10 +673,10 @@
               "hoursRows": []
             },
             {
-              "id": "28",
-              "name": "Tampa",
+              "id": "13",
+              "name": "Lincoln",
               "subtitle": "",
-              "slug": "tampa-2",
+              "slug": "lincoln",
               "num": "08",
               "href": null,
               "streetAddress": null,
@@ -489,6 +719,698 @@
               "perkRows": [],
               "departmentRows": [],
               "hoursRows": []
+            },
+            {
+              "id": "17",
+              "name": "Norfolk",
+              "subtitle": "",
+              "slug": "norfolk",
+              "num": "09",
+              "href": null,
+              "streetAddress": null,
+              "city": null,
+              "region": null,
+              "postalCode": null,
+              "country": null,
+              "latitude": null,
+              "longitude": null,
+              "phone": null,
+              "phoneUrl": null,
+              "mapUrl": null,
+              "email": null,
+              "brands": "",
+              "services": "",
+              "perks": "",
+              "brandKeys": "",
+              "perkKeys": "",
+              "perk1": null,
+              "perk2": null,
+              "perk3": null,
+              "departments": "",
+              "hours": "",
+              "phone2": null,
+              "phone2Url": null,
+              "phone3": null,
+              "phone3Url": null,
+              "group": null,
+              "groupKey": null,
+              "photo": {
+                "src": "",
+                "alt": ""
+              },
+              "banner": {
+                "src": "",
+                "alt": ""
+              },
+              "brandRows": [],
+              "serviceRows": [],
+              "perkRows": [],
+              "departmentRows": [],
+              "hoursRows": []
+            },
+            {
+              "id": "12",
+              "name": "Omaha",
+              "subtitle": "",
+              "slug": "omaha",
+              "num": "10",
+              "href": null,
+              "streetAddress": null,
+              "city": null,
+              "region": null,
+              "postalCode": null,
+              "country": null,
+              "latitude": null,
+              "longitude": null,
+              "phone": null,
+              "phoneUrl": null,
+              "mapUrl": null,
+              "email": null,
+              "brands": "",
+              "services": "",
+              "perks": "",
+              "brandKeys": "",
+              "perkKeys": "",
+              "perk1": null,
+              "perk2": null,
+              "perk3": null,
+              "departments": "",
+              "hours": "",
+              "phone2": null,
+              "phone2Url": null,
+              "phone3": null,
+              "phone3Url": null,
+              "group": null,
+              "groupKey": null,
+              "photo": {
+                "src": "",
+                "alt": ""
+              },
+              "banner": {
+                "src": "",
+                "alt": ""
+              },
+              "brandRows": [],
+              "serviceRows": [],
+              "perkRows": [],
+              "departmentRows": [],
+              "hoursRows": []
+            },
+            {
+              "id": "25",
+              "name": "tampa",
+              "subtitle": "",
+              "slug": "tampa-2",
+              "num": "11",
+              "href": null,
+              "streetAddress": null,
+              "city": "",
+              "region": "",
+              "postalCode": "",
+              "country": null,
+              "latitude": null,
+              "longitude": null,
+              "phone": "",
+              "phoneUrl": null,
+              "mapUrl": null,
+              "email": null,
+              "brands": "",
+              "services": "",
+              "perks": "",
+              "brandKeys": "",
+              "perkKeys": "",
+              "perk1": null,
+              "perk2": null,
+              "perk3": null,
+              "departments": "Sales · Used Sales · Service",
+              "hours": "Sales: 07:00–18:00 Mon–Fri, 08:00–14:00 Sat\n\nUsed Sales: 09:00–17:00 Mon–Fri\n\nService: 07:00–18:00 Mon–Fri, 08:00–14:00 Sat",
+              "phone2": null,
+              "phone2Url": null,
+              "phone3": null,
+              "phone3Url": null,
+              "group": null,
+              "groupKey": null,
+              "photo": {
+                "src": "",
+                "alt": ""
+              },
+              "banner": {
+                "src": "",
+                "alt": ""
+              },
+              "brandRows": [],
+              "serviceRows": [],
+              "perkRows": [],
+              "departmentRows": [
+                {
+                  "name": "Sales",
+                  "key": "sales",
+                  "phone": null,
+                  "phoneUrl": null,
+                  "email": null,
+                  "hours": "07:00–18:00 Mon–Fri, 08:00–14:00 Sat"
+                },
+                {
+                  "name": "Used Sales",
+                  "key": "used_sales",
+                  "phone": null,
+                  "phoneUrl": null,
+                  "email": null,
+                  "hours": "09:00–17:00 Mon–Fri"
+                },
+                {
+                  "name": "Service",
+                  "key": "service",
+                  "phone": null,
+                  "phoneUrl": null,
+                  "email": null,
+                  "hours": "07:00–18:00 Mon–Fri, 08:00–14:00 Sat"
+                }
+              ],
+              "hoursRows": [
+                {
+                  "department": "Sales",
+                  "key": "sales",
+                  "summary": "07:00–18:00 Mon–Fri, 08:00–14:00 Sat",
+                  "days": [
+                    {
+                      "day": "Sunday",
+                      "hours": "Closed",
+                      "opensAt": null,
+                      "closesAt": null,
+                      "closed": true
+                    },
+                    {
+                      "day": "Monday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Tuesday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Wednesday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Thursday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Friday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Saturday",
+                      "hours": "08:00–14:00",
+                      "opensAt": "08:00",
+                      "closesAt": "14:00",
+                      "closed": false
+                    }
+                  ]
+                },
+                {
+                  "department": "Used Sales",
+                  "key": "used_sales",
+                  "summary": "09:00–17:00 Mon–Fri",
+                  "days": [
+                    {
+                      "day": "Sunday",
+                      "hours": "Closed",
+                      "opensAt": null,
+                      "closesAt": null,
+                      "closed": true
+                    },
+                    {
+                      "day": "Monday",
+                      "hours": "09:00–17:00",
+                      "opensAt": "09:00",
+                      "closesAt": "17:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Tuesday",
+                      "hours": "09:00–17:00",
+                      "opensAt": "09:00",
+                      "closesAt": "17:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Wednesday",
+                      "hours": "09:00–17:00",
+                      "opensAt": "09:00",
+                      "closesAt": "17:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Thursday",
+                      "hours": "09:00–17:00",
+                      "opensAt": "09:00",
+                      "closesAt": "17:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Friday",
+                      "hours": "09:00–17:00",
+                      "opensAt": "09:00",
+                      "closesAt": "17:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Saturday",
+                      "hours": "Closed",
+                      "opensAt": null,
+                      "closesAt": null,
+                      "closed": true
+                    }
+                  ]
+                },
+                {
+                  "department": "Service",
+                  "key": "service",
+                  "summary": "07:00–18:00 Mon–Fri, 08:00–14:00 Sat",
+                  "days": [
+                    {
+                      "day": "Sunday",
+                      "hours": "Closed",
+                      "opensAt": null,
+                      "closesAt": null,
+                      "closed": true
+                    },
+                    {
+                      "day": "Monday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Tuesday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Wednesday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Thursday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Friday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Saturday",
+                      "hours": "08:00–14:00",
+                      "opensAt": "08:00",
+                      "closesAt": "14:00",
+                      "closed": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "9",
+              "name": "Tampa",
+              "subtitle": "",
+              "slug": "tampa",
+              "num": "12",
+              "href": null,
+              "streetAddress": null,
+              "city": null,
+              "region": null,
+              "postalCode": null,
+              "country": null,
+              "latitude": null,
+              "longitude": null,
+              "phone": null,
+              "phoneUrl": null,
+              "mapUrl": null,
+              "email": null,
+              "brands": "",
+              "services": "",
+              "perks": "",
+              "brandKeys": "",
+              "perkKeys": "",
+              "perk1": null,
+              "perk2": null,
+              "perk3": null,
+              "departments": "",
+              "hours": "",
+              "phone2": null,
+              "phone2Url": null,
+              "phone3": null,
+              "phone3Url": null,
+              "group": null,
+              "groupKey": null,
+              "photo": {
+                "src": "",
+                "alt": ""
+              },
+              "banner": {
+                "src": "",
+                "alt": ""
+              },
+              "brandRows": [],
+              "serviceRows": [],
+              "perkRows": [],
+              "departmentRows": [],
+              "hoursRows": []
+            },
+            {
+              "id": "5",
+              "name": "Texas",
+              "subtitle": "",
+              "slug": "main",
+              "num": "13",
+              "href": null,
+              "streetAddress": "4000, st texas",
+              "city": "St texas",
+              "region": "",
+              "postalCode": "",
+              "country": null,
+              "latitude": null,
+              "longitude": null,
+              "phone": "",
+              "phoneUrl": null,
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=4000%2C%20st%20texas%2C%20St%20texas",
+              "email": null,
+              "brands": "",
+              "services": "",
+              "perks": "",
+              "brandKeys": "",
+              "perkKeys": "",
+              "perk1": null,
+              "perk2": null,
+              "perk3": null,
+              "departments": "Sales · Used Sales · Service · Parts",
+              "hours": "Sales: 10:00–16:00 Sun, 07:00–18:00 Mon–Fri, 08:00–14:00 Sat\n\nUsed Sales: 08:00–17:00 Mon–Fri, 09:00–13:00 Sat\n\nService: 10:00–16:00 Sun, 07:00–18:00 Mon–Fri, 08:00–14:00 Sat\n\nParts: 07:00–18:00 Mon–Fri, 08:00–14:00 Sat",
+              "phone2": null,
+              "phone2Url": null,
+              "phone3": null,
+              "phone3Url": null,
+              "group": null,
+              "groupKey": null,
+              "photo": {
+                "src": "",
+                "alt": ""
+              },
+              "banner": {
+                "src": "",
+                "alt": ""
+              },
+              "brandRows": [],
+              "serviceRows": [],
+              "perkRows": [],
+              "departmentRows": [
+                {
+                  "name": "Sales",
+                  "key": "sales",
+                  "phone": null,
+                  "phoneUrl": null,
+                  "email": null,
+                  "hours": "10:00–16:00 Sun, 07:00–18:00 Mon–Fri, 08:00–14:00 Sat"
+                },
+                {
+                  "name": "Used Sales",
+                  "key": "used_sales",
+                  "phone": null,
+                  "phoneUrl": null,
+                  "email": null,
+                  "hours": "08:00–17:00 Mon–Fri, 09:00–13:00 Sat"
+                },
+                {
+                  "name": "Service",
+                  "key": "service",
+                  "phone": null,
+                  "phoneUrl": null,
+                  "email": null,
+                  "hours": "10:00–16:00 Sun, 07:00–18:00 Mon–Fri, 08:00–14:00 Sat"
+                },
+                {
+                  "name": "Parts",
+                  "key": "parts",
+                  "phone": null,
+                  "phoneUrl": null,
+                  "email": null,
+                  "hours": "07:00–18:00 Mon–Fri, 08:00–14:00 Sat"
+                }
+              ],
+              "hoursRows": [
+                {
+                  "department": "Sales",
+                  "key": "sales",
+                  "summary": "10:00–16:00 Sun, 07:00–18:00 Mon–Fri, 08:00–14:00 Sat",
+                  "days": [
+                    {
+                      "day": "Sunday",
+                      "hours": "10:00–16:00",
+                      "opensAt": "10:00",
+                      "closesAt": "16:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Monday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Tuesday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Wednesday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Thursday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Friday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Saturday",
+                      "hours": "08:00–14:00",
+                      "opensAt": "08:00",
+                      "closesAt": "14:00",
+                      "closed": false
+                    }
+                  ]
+                },
+                {
+                  "department": "Used Sales",
+                  "key": "used_sales",
+                  "summary": "08:00–17:00 Mon–Fri, 09:00–13:00 Sat",
+                  "days": [
+                    {
+                      "day": "Sunday",
+                      "hours": "Closed",
+                      "opensAt": null,
+                      "closesAt": null,
+                      "closed": true
+                    },
+                    {
+                      "day": "Monday",
+                      "hours": "08:00–17:00",
+                      "opensAt": "08:00",
+                      "closesAt": "17:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Tuesday",
+                      "hours": "08:00–17:00",
+                      "opensAt": "08:00",
+                      "closesAt": "17:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Wednesday",
+                      "hours": "08:00–17:00",
+                      "opensAt": "08:00",
+                      "closesAt": "17:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Thursday",
+                      "hours": "08:00–17:00",
+                      "opensAt": "08:00",
+                      "closesAt": "17:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Friday",
+                      "hours": "08:00–17:00",
+                      "opensAt": "08:00",
+                      "closesAt": "17:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Saturday",
+                      "hours": "09:00–13:00",
+                      "opensAt": "09:00",
+                      "closesAt": "13:00",
+                      "closed": false
+                    }
+                  ]
+                },
+                {
+                  "department": "Service",
+                  "key": "service",
+                  "summary": "10:00–16:00 Sun, 07:00–18:00 Mon–Fri, 08:00–14:00 Sat",
+                  "days": [
+                    {
+                      "day": "Sunday",
+                      "hours": "10:00–16:00",
+                      "opensAt": "10:00",
+                      "closesAt": "16:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Monday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Tuesday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Wednesday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Thursday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Friday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Saturday",
+                      "hours": "08:00–14:00",
+                      "opensAt": "08:00",
+                      "closesAt": "14:00",
+                      "closed": false
+                    }
+                  ]
+                },
+                {
+                  "department": "Parts",
+                  "key": "parts",
+                  "summary": "07:00–18:00 Mon–Fri, 08:00–14:00 Sat",
+                  "days": [
+                    {
+                      "day": "Sunday",
+                      "hours": "Closed",
+                      "opensAt": null,
+                      "closesAt": null,
+                      "closed": true
+                    },
+                    {
+                      "day": "Monday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Tuesday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Wednesday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Thursday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Friday",
+                      "hours": "07:00–18:00",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Saturday",
+                      "hours": "08:00–14:00",
+                      "opensAt": "08:00",
+                      "closesAt": "14:00",
+                      "closed": false
+                    }
+                  ]
+                }
+              ]
             }
           ],
           "brandFacets": [],
