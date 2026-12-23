@@ -60,6 +60,16 @@
       ]
     },
     {
+      "id": "widget",
+      "type": "widget",
+      "props": {
+        "widget": "staff",
+        "snapshot": {
+          "staff": []
+        }
+      }
+    },
+    {
       "id": "quick",
       "type": "iconGrid",
       "props": {
