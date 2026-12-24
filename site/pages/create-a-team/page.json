@@ -69,7 +69,8 @@
                   "props": {
                     "widget": "staff",
                     "config": {
-                      "showAll": true
+                      "showAll": true,
+                      "heading": "Our Core Team"
                     },
                     "snapshot": {
                       "staff": []
