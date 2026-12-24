@@ -1,0 +1,130 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "team-section",
+      "type": "section",
+      "props": {
+        "width": "wide",
+        "background": "paper"
+      },
+      "children": [
+        {
+          "id": "team-heading",
+          "type": "heading",
+          "props": {
+            "text": "Meet Our Team",
+            "headingLevel": 1,
+            "align": "center"
+          }
+        },
+        {
+          "id": "team-row",
+          "type": "row",
+          "props": {
+            "gap": 6,
+            "align": "center"
+          },
+          "children": [
+            {
+              "id": "staff-member-1",
+              "type": "column",
+              "props": {
+                "span": 4
+              },
+              "children": [
+                {
+                  "id": "staff-image-1",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/media/staff1.jpg",
+                      "alt": "Staff Member 1"
+                    },
+                    "width": "full"
+                  }
+                },
+                {
+                  "id": "staff-name-1",
+                  "type": "heading",
+                  "props": {
+                    "text": "John Doe",
+                    "headingLevel": 3
+                  }
+                },
+                {
+                  "id": "staff-title-1",
+                  "type": "text",
+                  "props": {
+                    "text": "Chief Executive Officer"
+                  }
+                },
+                {
+                  "id": "staff-profile-btn-1",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "label": "View Profile",
+                        "url": "/team/john-doe",
+                        "style": "link"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "staff-member-2",
+              "type": "column",
+              "props": {
+                "span": 4
+              },
+              "children": [
+                {
+                  "id": "staff-image-2",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/media/staff2.jpg",
+                      "alt": "Staff Member 2"
+                    },
+                    "width": "full"
+                  }
+                },
+                {
+                  "id": "staff-name-2",
+                  "type": "heading",
+                  "props": {
+                    "text": "Jane Smith",
+                    "headingLevel": 3
+                  }
+                },
+                {
+                  "id": "staff-title-2",
+                  "type": "text",
+                  "props": {
+                    "text": "Chief Operating Officer"
+                  }
+                },
+                {
+                  "id": "staff-profile-btn-2",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "label": "View Profile",
+                        "url": "/team/jane-smith",
+                        "style": "link"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
