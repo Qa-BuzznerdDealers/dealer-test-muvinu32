@@ -1,5 +1,75 @@
 {
   "runtimeVersion": "4.25.0",
-  "vocabularies": {},
+  "vocabularies": {
+    "pageTypes": [
+      "Home",
+      "Vehicle Listing",
+      "Vehicle Details",
+      "About Us",
+      "Hours & Directions",
+      "Contact Us",
+      "Finance",
+      "Service",
+      "Schedule Service",
+      "Service Specials",
+      "Parts",
+      "Blog",
+      "Trade In",
+      "Specials",
+      "Custom Dealer Content",
+      "Page Not Found",
+      "OnStar",
+      "Business Elite",
+      "DriverGear",
+      "Service Xpress",
+      "Other"
+    ],
+    "formTypes": [
+      "Get a Quote",
+      "Test Drive",
+      "Request More Info",
+      "email a Friend",
+      "General Contact",
+      "Service",
+      "Parts",
+      "Schedule Service",
+      "Employment",
+      "Trade In",
+      "Finance",
+      "Payment Estimator",
+      "Specials",
+      "Vehicle Finder",
+      "Dealer Custom",
+      "Make an Offer",
+      "Send to Mobile",
+      "Brochure Request",
+      "Newsletter",
+      "Registration",
+      "Other"
+    ],
+    "formFieldNames": [
+      "firstname",
+      "lastname",
+      "middlename",
+      "phonenumber",
+      "emailaddress",
+      "address",
+      "city",
+      "state",
+      "zipcode",
+      "comments",
+      "other"
+    ],
+    "leadTypes": [
+      "lead",
+      "handraiser",
+      "lead|handraiser"
+    ],
+    "websiteTiers": [
+      "Tier 1",
+      "Tier 2",
+      "Tier 3"
+    ]
+  },
   "providers": []
 }
